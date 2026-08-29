@@ -1,0 +1,1 @@
+# potplayer_ollama_translator
